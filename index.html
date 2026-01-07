@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Interativo para Programadores</title>
+    <meta name="description" content="Quiz interativo para programadores">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Quiz Interativo para Programadores</h1>
+    <p>Teste seus conhecimentos em programação</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Sobre o Quiz</h2>
+        <p>Este quiz foi desenvolvido para testar seus conhecimentos em programação e desenvolvimento web.</p>
+    </section>
+
+    <!-- Pergunta 1 -->
+    <section>
+        <h2>Pergunta 1</h2>
+        <p>Qual linguagem é usada para estruturar páginas web?</p>
+        <label><input type="radio" name="pergunta1" value="HTML"> HTML</label><br>
+        <label><input type="radio" name="pergunta1" value="Python"> Python</label><br>
+        <label><input type="radio" name="pergunta1" value="JavaScript"> JavaScript</label>
+    </section>
+
+    <!-- Pergunta 2 -->
+    <section>
+        <h2>Pergunta 2</h2>
+        <p>Na URL https://www.google.com, o trecho <strong>google.com</strong> é o:</p>
+        <input type="text" id="p2" placeholder="Digite sua resposta">
+    </section>
+
+    <!-- Pergunta 3 -->
+    <section>
+        <h2>Pergunta 3</h2>
+        <p>Digite um exemplo de senha forte:</p>
+        <input type="password" id="p3" placeholder="Digite uma senha">
+    </section>
+
+    <!-- Pergunta 4 -->
+    <section>
+        <h2>Pergunta 4</h2>
+        <p>Em que ano o HTML foi criado?</p>
+        <input type="number" id="p4" placeholder="Ex: 1991">
+    </section>
+
+    <!-- Pergunta 5 -->
+    <section>
+        <h2>Pergunta 5</h2>
+        <p>Quais dessas são linguagens de programação?</p>
+        <label><input type="checkbox" value="JavaScript"> JavaScript</label><br>
+        <label><input type="checkbox" value="HTML"> HTML</label><br>
+        <label><input type="checkbox" value="Java"> Java</label><br>
+        <label><input type="checkbox" value="CSS"> CSS</label>
+    </section>
+
+    <!-- Pergunta 6 -->
+    <section>
+        <h2>Pergunta 6</h2>
+        <p>Envie um arquivo HTML:</p>
+        <input type="file" id="p6">
+    </section>
+
+    <!-- Pergunta 7 -->
+    <section>
+        <h2>Pergunta 7</h2>
+        <p>Qual atributo define o tipo do input?</p>
+        <select id="p7">
+            <option value="">Selecione</option>
+            <option value="id">id</option>
+            <option value="type">type</option>
+            <option value="placeholder">placeholder</option>
+        </select>
+    </section>
+
+    <!-- Pergunta 8 (COM IMAGEM) -->
+    <section>
+        <h2>Pergunta 8</h2>
+        <p>Qual linguagem de programação é representada pelo logotipo abaixo?</p>
+
+        <figure>
+            <img src="Javalogo.png" alt="Logotipo da linguagem Java" class="quiz-image">
+            <figcaption>Figura: Logotipo de uma linguagem de programação</figcaption>
+        </figure>
+
+        <input type="text" id="p8" placeholder="Digite sua resposta">
+    </section>
+
+    <button id="btnFinalizar">Finalizar Quiz</button>
+
+    <section id="resultado">
+        <h2>Resultado Final</h2>
+        <p id="pontuacaoTexto"></p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; Quiz de Programadores</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
